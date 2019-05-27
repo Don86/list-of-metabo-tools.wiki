@@ -1,1 +1,6 @@
-Welcome to the list-of-metabo-tools wiki!
+## List of Metabolomics Tools
+A non-exhaustive list of open source metabolomics tools. If they're not here, they're either (a) deprecated after some testing, so I didn't bother, (b) obscure enough that other major platforms don't use them, or (c) so difficult to find that they're probably not commonly used. 
+
+* **ProteoWizard - msconvert** - converts metabolomics file formats into other metabolomics file formats, e.g. `.d` to `.mzML`. `ProteoWizard` actually has other tools as well, it's just that `msconvert` is the most commonly used one.
+* [**MetFrag**]("https://github.com/Don86/list-of-metabo-tools/wiki/metfrag") - Annotates peak data by looking up your online database of choice (e.g. KEGG, HMDB, etc). Available as a web app (GUI), command line tool, or R package.
+
