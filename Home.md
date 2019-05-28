@@ -5,4 +5,6 @@ A non-exhaustive list of open source metabolomics tools. If they're not here, th
 
 * [**MetFrag**](https://github.com/Don86/list-of-metabo-tools/wiki/metfrag) - Annotates peak data by looking up your online database of choice (e.g. KEGG, HMDB, etc). Available as a web app (GUI), command line tool, or R package. 
 
-* [**KEGG Mapper**] - Given a set of compounds of interest with their associated KEGG Ids, identifies them on a KEGG Map. https://www.genome.jp/kegg/mapper.html
+* **KEGG Mapper** - Given a set of compounds of interest with their associated KEGG Ids, identifies them on a KEGG Map. https://www.genome.jp/kegg/mapper.html
+
+* **MetaboAnalyst** - Available as a web app (v2.0) or R package (latest version v4.0, but not stable when I tried it). Performs analysis on data that's already for analysis, with some data processing tools as well. 
