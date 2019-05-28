@@ -17,6 +17,7 @@ Capabilities:
 * **Utilities**
     * Chemical compound ID standardization - converts common chemical names to KEGG IDs, HMDB Ids, etc. 
     * Batch effect correction - combines multiple datasets (separate `.csv` or `.txt` files from different batches) and combines them using [ComBat](https://www.ncbi.nlm.nih.gov/pubmed/16632515)
+* **Spectral analysis** - MetaboAnalysts suggests using `xcms` or `xcms-online` for LC-MS, and `GC-Autofit` for GC-MS.
 
 ### ^ = Data pre-processing steps
 These have a fairly standardized, optional, pre-processing procedure preceding the actual analysis:
