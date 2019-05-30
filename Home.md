@@ -17,4 +17,4 @@ Click on the title of each tool for more details (if more details are required/a
 
 * xmcs-online
 
-* GC-Autofit - Web app. Identifies and quantifies spectra from GC-MS. Has one fatal flaw: you need to sign in to use it, but there's no "log in" button.
+* **GC-Autofit** - Web app. Identifies and quantifies spectra from GC-MS. Has one fatal flaw: you need to sign in to use it, but the "log in" links don't work.
