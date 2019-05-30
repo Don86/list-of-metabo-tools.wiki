@@ -12,3 +12,7 @@ A non-exhaustive list of open source metabolomics tools. If they're not here, th
 * Mzmine 2
 
 * MS Dial
+
+* xmcs-online
+
+* GC-Autofit - Web app.
