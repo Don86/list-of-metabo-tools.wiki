@@ -1,5 +1,7 @@
 ## List of Metabolomics Tools
-A non-exhaustive list of open source metabolomics tools. If they're not here, they're either (a) deprecated (b) obscure enough that other major platforms don't use them, or (c) so difficult to find that they're probably not commonly used. Click on the title of each tool for more details (if more details are required/available), or refer to the sidebar on the right.
+A non-exhaustive list of open source metabolomics tools. If they're not here, they're either (a) deprecated (b) obscure enough that other major platforms don't use them, or (c) so difficult to find that they're probably not commonly used, which is in itself a good indicator of usefulness. 
+
+Click on the title of each tool for more details (if more details are required/available), or refer to the sidebar on the right.
 
 * **ProteoWizard - msconvert** - converts metabolomics file formats into other metabolomics file formats, e.g. `.d` to `.mzML`. `ProteoWizard` actually has other tools as well, it's just that `msconvert` is the most commonly used one. Available on Linux or Windows only. 
 
