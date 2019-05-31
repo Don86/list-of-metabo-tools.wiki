@@ -14,6 +14,8 @@ Click on the title of each tool for more details (if more details are required/a
 
 * [**MetaboAnalyst**](https://github.com/Don86/list-of-metabo-tools/wiki/metaboanalyst) - Available as a web app or R package. Performs analysis on data that's already for analysis, with some data processing tools as well. A really well-established tool (i.e. it does what it says it does extremely well).
 
+* MSnbase - R package for metabolomics and proteomics data processing. Strong overlap with `xcms`.
+
 * **CAMERA** - R package. Does a bunch of peak-annotation. However, I've heard repeated warnings about its efficacy, and it has `Build:error` on its Github readme.
 
 * Mzmine 2
