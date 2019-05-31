@@ -22,3 +22,6 @@ Click on the title of each tool for more details (if more details are required/a
 * **xmcs-online** -"*Preprocesses GCMS or LCMS data for high-throughput, untargeted analyte profiling*"
 
 * **GC-Autofit** - Web app. Identifies and quantifies spectra from GC-MS. Has one fatal flaw: you need to sign in to use it, but the "log in" links don't work.
+
+* MetExplore - Web app for exploring networks (has APIs!). Looks like an online version of Cytoscape.
+https://metexplore.toulouse.inra.fr/index.html/index.php
