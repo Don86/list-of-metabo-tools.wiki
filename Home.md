@@ -13,7 +13,7 @@ Click on the title of each tool for more details (if more details are required/a
 
 * Mzmine 2
 
-* MS Dial
+* **MS Dial** - "*MS-DIAL is a universal program for untargeted metabolomics- and lipidomics supporting any type of chromatography/mass spectrometry methods (GC/MS, GC-MS/MS, LC/MS, and LC-MS/MS etc.).*"
 
 * xmcs-online
 
