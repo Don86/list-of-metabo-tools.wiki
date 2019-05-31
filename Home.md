@@ -26,5 +26,5 @@ Click on the title of each tool for more details (if more details are required/a
 
 * **GC-Autofit** - Web app. Identifies and quantifies spectra from GC-MS. Has one fatal flaw: you need to sign in to use it, but the "log in" links don't work.
 
-* MetExplore - Web app for exploring networks (has APIs!). Looks like an online version of Cytoscape.
+* MetExplore - Web app for exploring networks (has APIs!). Looks like an online version of Cytoscape. This got focused into a pathway enrichment tool for human metabolite network for W4M. 
 https://metexplore.toulouse.inra.fr/index.html/index.php
