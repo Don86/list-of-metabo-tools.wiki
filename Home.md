@@ -34,7 +34,7 @@ https://metexplore.toulouse.inra.fr/index.html/index.php
 
 * **MSnbase**[4] - R package for metabolomics and proteomics data processing. Strong overlap with `xcms`, so much so that if `xcms` is included, then there's no need for `MSnbase`.
 
-* **Mzmine 2**[9] - A tool kit for mass-spectrometry data processing (e.g. peak normalization/identification/alignment) and analysis (e.g. plotting, PCA, clustering), with the main focus on LC-MS data. 
+* [**Mzmine 2**](https://github.com/Don86/list-of-metabo-tools/wiki/mzmine2)[9] - A tool kit for mass-spectrometry data processing (e.g. peak normalization/identification/alignment) and analysis (e.g. plotting, PCA, clustering), with the main focus on LC-MS data. 
 
 * **MS Dial** - "*MS-DIAL is a universal program for untargeted metabolomics- and lipidomics supporting any type of chromatography/mass spectrometry methods (GC/MS, GC-MS/MS, LC/MS, and LC-MS/MS etc.).*"
 
