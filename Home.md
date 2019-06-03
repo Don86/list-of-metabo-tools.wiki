@@ -24,7 +24,7 @@ Click on the title of each tool for more details (if more details are required/a
 
 * **MS Dial** - "*MS-DIAL is a universal program for untargeted metabolomics- and lipidomics supporting any type of chromatography/mass spectrometry methods (GC/MS, GC-MS/MS, LC/MS, and LC-MS/MS etc.).*"
 
-* **xmcs-online** -"*Preprocesses GCMS or LCMS data for high-throughput, untargeted analyte profiling*". A web-based version of the `xcms` R package; probably has fewer capabilities.
+* [**xmcs-online**](https://github.com/Don86/list-of-metabo-tools/wiki/xcms-online) -"*Preprocesses GCMS or LCMS data for high-throughput, untargeted analyte profiling*". A web-based version of the `xcms` R package; probably has fewer capabilities.
 
 * **GC-Autofit** - Web app. Identifies and quantifies spectra from GC-MS. Has one fatal flaw: you need to sign in to use it, but the "log in" links don't work.
 
