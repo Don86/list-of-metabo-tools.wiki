@@ -48,4 +48,6 @@ My recommendation is based on:
 * a lot on whether the tool even works at all
 * Also a lot on whether the tool is written in a code base that is still being supported. 
 
+In general, I highly recommend tools that *do one thing, and do it very well*. An example is `MetFrag` (somewhat - I'm not actually sure if `MetFrag` is superior to `AMDIS` in quality of results), or `msconvert`.
+
 I can't really make any statements about *how well* the tool does what it says it does, nor do I really want to, because developers (generally) don't tell users which tools they should be using. The developer's job is (generally) to provide options, not take them away. Users don't even usually assess a tool based on efficacy - ease-of-use and ease-of-learning are actually much more important factors. 
