@@ -5,7 +5,7 @@
 A non-exhaustive list of open source metabolomics tools. If they're not here, they're either (a) deprecated (b) obscure enough that other major platforms don't use them, or (c) so difficult to find that they're probably not commonly used, which is in itself a good indicator of usefulness. 
 
 ## Tool Recommendation for Galaxy Aus
-Next to each tool title is a number in brackets like so: [10], ranging from 0 to 10. This is my personal recommendation on whether or not this should be included in Galaxy Aus. 
+Next to each tool title is a number in brackets like so: [10], ranging from 1 to 10. This is my personal recommendation on whether or not this should be included in Galaxy Aus. 
  * 10 is "highly recommended". 
  * 1 means "low recommendation".
 
