@@ -1,5 +1,5 @@
-# xcms-online
+# [xcms-online](https://xcmsonline.scripps.edu/landing_page.php?pgcontent=mainPage)
 
-Allows the user to do analysis in step-by-step wizards, like in the screenshot below.
+A web app based on the `xcms` engine. Allows the user to do analysis in step-by-step wizards, like in the screenshot below.
 
 ![xcms-o-screenshot](https://github.com/Don86/list-of-metabo-tools/blob/master/assets/xcms-o-screener.png)
