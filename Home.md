@@ -21,21 +21,21 @@ Click on the title of each tool for more details (if more details are required/a
 
 * [**MetaboAnalyst**](https://github.com/Don86/list-of-metabo-tools/wiki/metaboanalyst)[N/A] - Available as a web app or R package. Performs analysis on data that's already for analysis, with some data processing tools as well. A really well-established tool (i.e. it does what it says it does extremely well).
 
-* MSnbase - R package for metabolomics and proteomics data processing. Strong overlap with `xcms`.
+* **MSnbase**[4] - R package for metabolomics and proteomics data processing. Strong overlap with `xcms`, so much so that if `xcms` is included, then there's no need for `MSnbase`.
 
-* **CAMERA[3]** - R package. Does a bunch of peak-annotation. However, I've heard repeated warnings about its efficacy, and it has `Build:error` on its Github readme.
+* **CAMERA**[3] - R package. Does a bunch of peak-annotation. However, I've heard repeated warnings about its efficacy, and it has `Build:error` on its Github readme.
 
 * Mzmine 2
 
-* **Biosigner[5]** - R package. Uses some machine learning methods to discover molecules which effectively discriminate between case and condition. Paradoxically, if you know enough about ML to use this package effectively, you probably don't need it (not when you can use the more powerful `caret`). https://bioconductor.org/packages/release/bioc/html/biosigner.html. 
+* **Biosigner**[5] - R package. Uses some machine learning methods to discover molecules which effectively discriminate between case and condition. Paradoxically, if you know enough about ML to use this package effectively, you probably don't need it (not when you can use the more powerful `caret`). https://bioconductor.org/packages/release/bioc/html/biosigner.html. 
 
 * **MS Dial** - "*MS-DIAL is a universal program for untargeted metabolomics- and lipidomics supporting any type of chromatography/mass spectrometry methods (GC/MS, GC-MS/MS, LC/MS, and LC-MS/MS etc.).*"
 
 * [**xmcs-online**](https://github.com/Don86/list-of-metabo-tools/wiki/xcms-online)[10] -"*Preprocesses GCMS or LCMS data for high-throughput, untargeted analyte profiling*". A web-based version of the `xcms` R package; probably has fewer capabilities. I'm recommending the `xcms` engine for inclusion in Galaxy Aus.
 
-* **GC-Autofit[1]** - Web app. Identifies and quantifies spectra from GC-MS. Has one fatal flaw: you need to sign in to use it, but the "log in" links don't work.
+* **GC-Autofit**[1] - Web app. Identifies and quantifies spectra from GC-MS. Has one fatal flaw: you need to sign in to use it, but the "log in" links don't work.
 
-* MetExplore[6] - Web app for exploring networks (has APIs!). Looks like an online version of Cytoscape. This got focused into a pathway enrichment tool for human metabolite network for W4M. 
+* **MetExplore**[8] - Web app for exploring networks (has APIs!). Looks like an online version of Cytoscape. This got focused into a pathway enrichment tool for human metabolite network for W4M. 
 https://metexplore.toulouse.inra.fr/index.html/index.php
 
 
