@@ -15,7 +15,7 @@ See notes on tool recommendation below, after the list.
 
 ## The List
 
-* **AMDIS**[10] - point-and-click software that searches NIST for metabolite profiling. Does **not** do quantitation. 
+* [**AMDIS**](https://github.com/Don86/list-of-metabo-tools/wiki/amdis)[10] - point-and-click software that searches NIST for metabolite profiling. Does **not** do quantitation. 
 
 * **ProteoWizard - msconvert**[10] - converts metabolomics file formats into other metabolomics file formats, e.g. `.d` to `.mzML`. `ProteoWizard` actually has other tools as well, it's just that `msconvert` is the most commonly used one. Available on Linux or Windows only. 
 
