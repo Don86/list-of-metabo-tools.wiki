@@ -7,3 +7,4 @@
 * [MetFrag](https://github.com/Don86/list-of-metabo-tools/wiki/metfrag)
 * [MetaboAnalyst](https://github.com/Don86/list-of-metabo-tools/wiki/metaboanalyst)
 * [MS-Dial](https://github.com/Don86/list-of-metabo-tools/wiki/msdial)
+* [xsms-online](https://github.com/Don86/list-of-metabo-tools/wiki/msdial)
