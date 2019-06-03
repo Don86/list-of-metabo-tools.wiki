@@ -15,6 +15,8 @@ Click on the title of each tool for more details (if more details are required/a
 
 ## The List
 
+* **AMDIS**[10] - point-and-click software that searches NIST for metabolite profiling. Does **not** do quantitation. 
+
 * **ProteoWizard - msconvert**[10] - converts metabolomics file formats into other metabolomics file formats, e.g. `.d` to `.mzML`. `ProteoWizard` actually has other tools as well, it's just that `msconvert` is the most commonly used one. Available on Linux or Windows only. 
 
 * [**MetFrag**](https://github.com/Don86/list-of-metabo-tools/wiki/metfrag)[10] - Annotates peak data by looking up your online database of choice (e.g. KEGG, HMDB, etc). Available as a web app (GUI), command line tool, or R package. 
@@ -47,6 +49,7 @@ My recommendation is based on:
 * a little bit on how well the tool does what it says it does
 * a lot on whether the tool even works at all
 * Also a lot on whether the tool is written in a code base that is still being supported. 
+Note that I don't actually know what can or cannot be subsumed into the Galaxy web app, so I'm just assuming that everything can be included. 
 
 In general, I highly recommend tools that *do one thing, and do it very well*. An example is `MetFrag` (somewhat - I'm not actually sure if `MetFrag` is superior to `AMDIS` in quality of results), or `msconvert`.
 
