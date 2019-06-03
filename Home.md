@@ -15,6 +15,8 @@ Click on the title of each tool for more details (if more details are required/a
 
 * **ProteoWizard - msconvert**[10] - converts metabolomics file formats into other metabolomics file formats, e.g. `.d` to `.mzML`. `ProteoWizard` actually has other tools as well, it's just that `msconvert` is the most commonly used one. Available on Linux or Windows only. 
 
+## The List
+
 * [**MetFrag**](https://github.com/Don86/list-of-metabo-tools/wiki/metfrag)[10] - Annotates peak data by looking up your online database of choice (e.g. KEGG, HMDB, etc). Available as a web app (GUI), command line tool, or R package. 
 
 * **KEGG Mapper**[10] - Given a set of compounds of interest with their associated KEGG Ids, identifies them on a KEGG Map. https://www.genome.jp/kegg/mapper.html
