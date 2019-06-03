@@ -38,7 +38,7 @@ https://metexplore.toulouse.inra.fr/index.html/index.php
 
 * **MS Dial** - "*MS-DIAL is a universal program for untargeted metabolomics- and lipidomics supporting any type of chromatography/mass spectrometry methods (GC/MS, GC-MS/MS, LC/MS, and LC-MS/MS etc.).*"
 
-* **ProteoWizard - msconvert**[10] - converts metabolomics file formats into other metabolomics file formats, e.g. `.d` to `.mzML`. `ProteoWizard` actually has other tools as well, it's just that `msconvert` is the most commonly used one. Available on Linux or Windows only. 
+* **msconvert (ProteoWizard)**[10] - converts metabolomics file formats into other metabolomics file formats, e.g. `.d` to `.mzML`. `ProteoWizard` actually has other tools as well, it's just that `msconvert` is the most commonly used one. Available on Linux or Windows only. 
 
 * [**xmcs-online**](https://github.com/Don86/list-of-metabo-tools/wiki/xcms-online)[10] -"*Preprocesses GCMS or LCMS data for high-throughput, untargeted analyte profiling*". A web-based version of the `xcms` R package; probably has fewer capabilities. 
 
