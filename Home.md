@@ -27,7 +27,7 @@ See notes on tool recommendation below, after the list.
 
 * [**MetFrag**](https://github.com/Don86/list-of-metabo-tools/wiki/metfrag)[10] - Annotates peak data by looking up your online database of choice (e.g. KEGG, HMDB, etc). Available as a web app (GUI), command line tool, or R package. 
 
-* **MetExplore**[8] - Web app for exploring networks (has APIs!). Looks like an online version of Cytoscape. This got focused into a pathway enrichment tool for human metabolite network for W4M, within PheNoMeNal.
+* **MetExplore**[8] - Web app for exploring networks (has APIs!). Looks like an online version of Cytoscape. This got used to write a pathway enrichment tool for human metabolite network for W4M, within PheNoMeNal.
 https://metexplore.toulouse.inra.fr/index.html/index.php
 
 * [**MetaboAnalyst**](https://github.com/Don86/list-of-metabo-tools/wiki/metaboanalyst)[N/A] - Available as a web app or R package. Performs analysis on data that's already for analysis, with some data processing tools as well. A really well-established tool (i.e. it does what it says it does extremely well).
