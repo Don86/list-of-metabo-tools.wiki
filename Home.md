@@ -27,6 +27,9 @@ See notes on tool recommendation below, after the list.
 
 * [**MetFrag**](https://github.com/Don86/list-of-metabo-tools/wiki/metfrag)[10] - Annotates peak data by looking up your online database of choice (e.g. KEGG, HMDB, etc). Available as a web app (GUI), command line tool, or R package. 
 
+* **MetExplore**[8] - Web app for exploring networks (has APIs!). Looks like an online version of Cytoscape. This got focused into a pathway enrichment tool for human metabolite network for W4M, within PheNoMeNal.
+https://metexplore.toulouse.inra.fr/index.html/index.php
+
 * [**MetaboAnalyst**](https://github.com/Don86/list-of-metabo-tools/wiki/metaboanalyst)[N/A] - Available as a web app or R package. Performs analysis on data that's already for analysis, with some data processing tools as well. A really well-established tool (i.e. it does what it says it does extremely well).
 
 * **MSnbase**[4] - R package for metabolomics and proteomics data processing. Strong overlap with `xcms`, so much so that if `xcms` is included, then there's no need for `MSnbase`.
@@ -37,12 +40,7 @@ See notes on tool recommendation below, after the list.
 
 * **ProteoWizard - msconvert**[10] - converts metabolomics file formats into other metabolomics file formats, e.g. `.d` to `.mzML`. `ProteoWizard` actually has other tools as well, it's just that `msconvert` is the most commonly used one. Available on Linux or Windows only. 
 
-* [**xmcs-online**](https://github.com/Don86/list-of-metabo-tools/wiki/xcms-online)[10] -"*Preprocesses GCMS or LCMS data for high-throughput, untargeted analyte profiling*". A web-based version of the `xcms` R package; probably has fewer capabilities. I'm recommending the `xcms` engine for inclusion in Galaxy Aus.
-
-
-* **MetExplore**[8] - Web app for exploring networks (has APIs!). Looks like an online version of Cytoscape. This got focused into a pathway enrichment tool for human metabolite network for W4M, within PheNoMeNal.
-https://metexplore.toulouse.inra.fr/index.html/index.php
-
+* [**xmcs-online**](https://github.com/Don86/list-of-metabo-tools/wiki/xcms-online)[10] -"*Preprocesses GCMS or LCMS data for high-throughput, untargeted analyte profiling*". A web-based version of the `xcms` R package; probably has fewer capabilities. 
 
 ## Notes: Tool recommendation
 
