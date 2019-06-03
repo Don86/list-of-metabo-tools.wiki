@@ -47,5 +47,3 @@ My recommendation is based on:
 * Also a lot on whether the tool is written in a code base that is still being supported. 
 
 I can't really make any statements about *how well* the tool does what it says it does, nor do I really want to, because developers (generally) don't tell users which tools they should be using. The developer's job is (generally) to provide options, not take them away. Users don't even usually assess a tool based on efficacy - ease-of-use and ease-of-learning are actually much more important factors. 
-
-Bioinformatics tools are rife with phD projects that started out as learning projects, and then turned into papers. These tools are not likely to be well-written in the first instance; some mature through subsequent overhauls and re-iterations. 
