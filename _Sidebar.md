@@ -8,4 +8,5 @@
 * [MetFrag](https://github.com/Don86/list-of-metabo-tools/wiki/metfrag)
 * [MetaboAnalyst](https://github.com/Don86/list-of-metabo-tools/wiki/metaboanalyst)
 * [MS-Dial](https://github.com/Don86/list-of-metabo-tools/wiki/msdial)
+* [MZmine2](https://github.com/Don86/list-of-metabo-tools/wiki/mzmine2)
 * [xcms-online](https://github.com/Don86/list-of-metabo-tools/wiki/msdial)
