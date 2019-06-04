@@ -34,7 +34,7 @@ https://metexplore.toulouse.inra.fr/index.html/index.php
 
 * [**Mzmine 2**](https://github.com/Don86/list-of-metabo-tools/wiki/mzmine2)[9] - A tool kit for mass-spectrometry data processing (e.g. peak normalization/identification/alignment) and analysis (e.g. plotting, PCA, clustering), with the main focus on LC-MS data. 
 
-* **MS Dial** - "*MS-DIAL is a universal program for untargeted metabolomics- and lipidomics supporting any type of chromatography/mass spectrometry methods (GC/MS, GC-MS/MS, LC/MS, and LC-MS/MS etc.).*"
+* **MS Dial v3.7**[10] - "*MS-DIAL is a universal program for untargeted metabolomics and lipidomics supporting any type of chromatography/mass spectrometry methods (GC/MS, GC-MS/MS, LC/MS, and LC-MS/MS etc.).*" Does peak detection, deconvolution, alignment, and identification, and probably some downstream stats as well. 
 
 * **msconvert (ProteoWizard)**[10] - converts metabolomics file formats into other metabolomics file formats, e.g. `.d` to `.mzML`. 
 
