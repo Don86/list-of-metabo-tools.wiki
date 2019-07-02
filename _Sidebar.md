@@ -5,6 +5,7 @@
 ## Tutorials
 
 * [Metabolite-set Enrichment Analysis](https://github.com/Don86/list-of-metabo-tools/wiki/msea)
+* [Pathway Enrichment Analysis](https://github.com/Don86/list-of-metabo-tools/wiki/maca-pathway-analysis)
 
 ## Tool Listings
 
