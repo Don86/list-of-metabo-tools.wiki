@@ -2,7 +2,11 @@
 
 * [Home](https://github.com/Don86/list-of-metabo-tools/wiki/home)
 
-## Full List
+## Tutorials
+
+* [Metabolite-set Enrichment Analysis](https://github.com/Don86/list-of-metabo-tools/wiki/msea)
+
+## Tool Listings
 
 * [AMDIS](https://github.com/Don86/list-of-metabo-tools/wiki/amdis)
 * [MetFrag](https://github.com/Don86/list-of-metabo-tools/wiki/metfrag)
