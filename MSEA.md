@@ -25,6 +25,8 @@ Note that the output of all three is largely in a similar format. The outputs ar
   * `p-value`: p-value, as computed by different methods for ORA, SPP or QEA respectively. 
   * `Holm P` and `FDR`: The *Bonferroni* corrected *P*-value and FDR are also presented for multiple comparisons correction
 
+Note that the `barchart` view has a "fold-change" axis: this is `hits`/`expect`, i.e. the number of observed hits/the number of expected hits (that would have resulted just from random chance. 
+
 ## 1.  ORA
 
 Uses a hypergeometric test (see Appendix) to evaluate whether a particular metabolite set. The *P*-value from ORA indicates the *probability of seeing at least a particular number of metabolites from a certain metabolite set*, from the input compound list. 
