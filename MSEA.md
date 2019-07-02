@@ -29,7 +29,7 @@ Note that the `barchart` view has a "fold-change" axis: this is `hits`/`expect`,
 
 ## 1.  ORA
 
-Uses a hypergeometric test (see Appendix) to evaluate whether a particular metabolite set. The *P*-value from ORA indicates the *probability of seeing at least a particular number of metabolites from a certain metabolite set*, from the input compound list. 
+Uses a hypergeometric test (see Appendix) to evaluate whether a particular metabolite set. The *P*-value from ORA indicates the *probability of seeing at least a particular number of metabolites from a certain metabolite set*, from the input compound list. **Note that `MetaboAnalyst.ca` does not account for underrepresentation**.
 
 ### Input
   * a list of compound names
@@ -56,4 +56,4 @@ The MSEA back end uses the `globaltest` algo:
 
 ## Appendix
 
-The hypergeometric test uses the hypergeometric distribution to calculate the statistical significance of having drawn a specific *k* successes (out of *n* total draws) from a population of size *N*. In overrepresentation analysis, the hypergeometric p-value is calculated as the probability of randomly drawing *k* or more successes from the population in *n* total draws. Note that `MetaboAnalyst.ca` does not account for *underrepresentation*. 
+The hypergeometric test uses the hypergeometric distribution to calculate the statistical significance of having drawn a specific *k* successes (out of *n* total draws) from a population of size *N*. In overrepresentation analysis, the hypergeometric p-value is calculated as the probability of randomly drawing *k* or more successes from the population in *n* total draws. 
