@@ -56,4 +56,4 @@ The MSEA back end uses the `globaltest` algo:
 
 ## Appendix
 
-hypergeometric test uses the hypergeometric distribution to calculate the statistical significance of having drawn a specific *k* successes (out of *n* total draws) from a population of size *N*. In overrepresentation analysis, the hypergeometric p-value is calculated as the probability of randomly drawing *k* or more successes from the population in *n* total draws.
+The hypergeometric test uses the hypergeometric distribution to calculate the statistical significance of having drawn a specific *k* successes (out of *n* total draws) from a population of size *N*. In overrepresentation analysis, the hypergeometric p-value is calculated as the probability of randomly drawing *k* or more successes from the population in *n* total draws.
