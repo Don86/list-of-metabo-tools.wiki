@@ -46,7 +46,7 @@ Motivation: in common biofluids like blood, urine or CSF, normal concentration r
 ## 3. QEA
 
 ### Input
-* a table of metabolites (column names) and individual samples (rows). The table is populated with concentration data. The first column is normally an experimental group of some kind (e.g. case control). Experimental groupings can be discrete or continuous.
+* a table of metabolites (column names) and individual samples (rows). The table is populated with concentration data. The first column is normally an experimental group of some kind (e.g. case control); note that QEA can only accept 2 groups at a time. Experimental groupings can be discrete or continuous.
 * User-selected metabolite sets of interest
 
 The MSEA back end uses the `globaltest` algo:
