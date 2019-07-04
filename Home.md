@@ -1,11 +1,13 @@
+## Tutorials
+
+ * KEGG API quick start tutorial (WIP)
+
 ## List of Metabolomics Tools
 
 A non-exhaustive list of open source metabolomics tools. If they're not here, they're either (a) deprecated (b) obscure enough that other major platforms don't use them, or (c) so difficult to find that they're probably not commonly used, which is in itself a good indicator of usefulness. 
 
 Click on the title of each tool for more details (if more details are required/available), or refer to the sidebar on the right.
 
-
-## The List
 
 * [**AMDIS**](https://github.com/Don86/list-of-metabo-tools/wiki/amdis) - point-and-click software that searches NIST for metabolite profiling. Does **not** do quantitation. 
 
