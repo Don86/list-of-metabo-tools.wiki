@@ -1,6 +1,6 @@
 ## Tutorials
 
- * KEGG API quick start tutorial (WIP)
+* *List coming soon*, or refer to the sidebar on the right.
 
 ## List of Metabolomics Tools
 
@@ -8,12 +8,13 @@ A non-exhaustive list of open source metabolomics tools. If they're not here, th
 
 Click on the title of each tool for more details (if more details are required/available), or refer to the sidebar on the right.
 
-
 * [**AMDIS**](https://github.com/Don86/list-of-metabo-tools/wiki/amdis) - point-and-click software that searches NIST for metabolite profiling. Does **not** do quantitation. 
 
 * **Biosigner** - R package. Uses some machine learning methods to discover molecules which effectively discriminate between case and condition. Paradoxically, if you know enough about ML to use this package effectively, you probably don't need it (not when you can use the more powerful `caret`). https://bioconductor.org/packages/release/bioc/html/biosigner.html. 
 
 * **CAMERA** - R package. Does a bunch of peak-annotation. However, I've heard repeated warnings about its efficacy, and it has `Build:error` on its Github readme.
+
+* **EL-MAVEN** - Free, open-source, GUI software, available for Windows or Mac. Does peak alignment, grouping, automated annotation (with reference to an external database or uploaded compounds list), isotope detection, and basic statistical analysis. 
 
 * **GC-Autofit** - Web app. Identifies and quantifies spectra from GC-MS. 
 
