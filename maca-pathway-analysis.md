@@ -19,7 +19,7 @@ There are also two ways of assessing node "importance" via topological (i.e. gra
 ### Output
 
 This returns a table with the columns:
- * Pathway name: common pathway name. It's unfortunate that there's no easy way to extract the `map` ID that a KEGG API can recognize. 
+ * Pathway name: common pathway name. 
  * Match status: number of hits/ number of compounds in that pathway
  * `p`, `-log(p)`, `Holm p`, `FDR`: various incarnations of the p-value, of which `FDR` is of primary interest.
- * `Impact`: ?
+ * `Impact`: A topological measure of "pathway impact", depending on the algorithm selected. I personally wouldn't pay too much attention to this, because the impact of a pathway should be the result of an actual biological analysis, not from a graph-theoretic computation.
