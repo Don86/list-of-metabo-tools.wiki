@@ -5,6 +5,7 @@
 ## Tutorials
 
 * [iPath](https://github.com/Don86/list-of-metabo-tools/wiki/ipath)
+* [Method: `globaltest`](https://github.com/Don86/list-of-metabo-tools/wiki/globaltest)
 * [Metabolite-set Enrichment Analysis](https://github.com/Don86/list-of-metabo-tools/wiki/msea)
 * [Pathway Enrichment Analysis](https://github.com/Don86/list-of-metabo-tools/wiki/maca-pathway-analysis)
 
