@@ -2,7 +2,7 @@
 
 | Name         | Manually-drawn? | Map Source     | SVG  Exportable? | API | Species filter? | Friendly? | Free? |
 |--------------|-----------------|----------------|------------------|-----|-----------------|-----------|-------|
-| Metacyc      | Yes             | Varied         | Y                |     | Y               | 3         | Y     |
+| Metacyc      | Yes             | Varied         | Y                | N   | Y               | 3         | Y     |
 | BioCyc       | Unknown         | Varied         | Unknown          | Y   | Y               | 1         | N     |
 | SMPDB        | Yes             | Not declared   | Y                | N   | N, HU only      | 8         | Y     |
 | WikiPathways | Yes             | User-submitted | Y                | Y   | Y               | 10        | Y     |
