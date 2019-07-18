@@ -1,13 +1,13 @@
 ## Pathway Analysis Tools
 
-| Name         | Manually-drawn? | Map Source                                                       | SVG  Exportable? | API | Species filter? | Friendly? | Free?                      |
-|--------------|-----------------|------------------------------------------------------------------|------------------|-----|-----------------|-----------|----------------------------|
-| Metacyc      | Yes             | Curated from publications,  with different tiers of reliability. | Y                |     | Y               | 3         | Y for academic researchers |
-| BioCyc       | Unknown         | Curated from publications, with different tiers of reliability.  | Unknown          | Y   | Y               | 1         | N                          |
-| SMPDB        | Yes             | Not declared                                                     | Y                | N   | N, HU only      | 8         | Y                          |
-| WikiPathways | Yes             | User-submitted                                                   | Y                | Y   | Y               | 10        | Y                          |
-| KEGG         | Yes             | Drawn by staff                                                   | N                | Y   | Y               | 4         | Y                          |
-| iPath        | Yes (from KEGG) | KEGG                                                             | Y                | Y   | Y               | 10        | Y                          |
+| Name         | Manually-drawn? | Map Source     | SVG  Exportable? | API | Species filter? | Friendly? | Free? |
+|--------------|-----------------|----------------|------------------|-----|-----------------|-----------|-------|
+| Metacyc      | Yes             | Varied         | Y                |     | Y               | 3         | Y     |
+| BioCyc       | Unknown         | Varied         | Unknown          | Y   | Y               | 1         | N     |
+| SMPDB        | Yes             | Not declared   | Y                | N   | N, HU only      | 8         | Y     |
+| WikiPathways | Yes             | User-submitted | Y                | Y   | Y               | 10        | Y     |
+| KEGG         | Yes             | Drawn by staff | N                | Y   | Y               | 4         | Y     |
+| iPath        | Yes (from KEGG) | KEGG           | Y                | Y   | Y               | 10        | Y     |
 
 * **MetaCyc** - Metabolomics-centric website with the probably the best quality pathway database available - different tiers of reliability. Dealbreakers: can't answer the basic question: "*which pathways do my couple hundred metabolites-of-interest reside in*? (only allows up to 4 compounds), almost no pathway interactivity, pathways only downloadable as `postscript` or `.pdf`, neither of which are very editable after downloading. 
 * **SMPDB** - Multi-omics website, supported by Wishart Lab. Actually very close to the perfect metabolomics-centric pathway analysis tool, except that it's only for *homo sapiens*. Allows you to:
