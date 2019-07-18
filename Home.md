@@ -1,8 +1,23 @@
-## Tutorials
+## Pathway Analysis Tools
 
-* *List coming soon*, or refer to the sidebar on the right.
+| Name         | Manually-drawn? | Map Source                                                       | SVG  Exportable? | API | Species filter? | Friendly? | Free?                      |
+|--------------|-----------------|------------------------------------------------------------------|------------------|-----|-----------------|-----------|----------------------------|
+| Metacyc      | Yes             | Curated from publications,  with different tiers of reliability. | N                |     | Y               | 3         | Y for academic researchers |
+| BioCyc       | Unknown         | Curated from publications, with different tiers of reliability.  | Unknown          | Y   | Y               | 1         | N                          |
+| SMPDB        | Yes             | Not declared                                                     | Y                | N   | N, HU only      | 8         | Y                          |
+| WikiPathways | Yes             | User-submitted                                                   | Y                | Y   | Y               | 10        | Y                          |
+| KEGG         | Yes             | Drawn by staff                                                   | N                | Y   | Y               | 4         | Y                          |
+| iPath        | Yes (from KEGG) | KEGG                                                             | Y                | Y   | Y               | 10        | Y                          |
 
-## List of Metabolomics Tools
+* **MetaCyc** - Metabolomics-centric website with the probably the best quality pathway database available - different tiers of reliability. Dealbreakers: can't answer the basic question: "*which pathways do my couple hundred metabolites-of-interest reside in*? (only allows up to 4 compounds), almost no pathway interactivity, pathways only downloadable as `postscript` or `.pdf`, neither of which are very editable after downloading. 
+* **SMPDB** - Multi-omics website, supported by Wishart Lab. Actually very close to the perfect metabolomics-centric pathway analysis tool, except that it's only for *homo sapiens*. Allows you to:
+    * Given a list of metabolites-of-interest, search which pathways appear to be the most impacted (ranked by a rather opaque "score". Contrast with pathway enrichment in MetaboAnalyst, where explicitly mentions that it uses *overrepresentation analysis*.)
+    * Click-through and explore your pathway of choice to (e.g. click on each of the nodes to see full name, chemical information, structure, etc...)
+* **KEGG** - Manually drawn pathways, in `.kgml` format, following KEGG specific IDs, nomenclature, and categorization (e.g. KEGG modules or KEGG maps). Disadvantage: extremely difficult to get `.kgml` to talk to anything else, e.g. `Cytoscape` or `Vanted`. Is the database behind:
+    * **KEGG Mapper** - Given a set of compounds of interest with their associated KEGG Ids, identifies them on a KEGG Map. 
+    * **iPath** - A friendlier version of KEGG Mapper, with an API. 
+
+## Metabolomics Data-Preprocessing Tools
 
 A non-exhaustive list of open source metabolomics tools. If they're not here, they're either (a) deprecated (b) obscure enough that other major platforms don't use them, or (c) so difficult to find that they're probably not commonly used, which is in itself a good indicator of usefulness. 
 
@@ -17,8 +32,6 @@ Click on the title of each tool for more details (if more details are required/a
 * **EL-MAVEN** - Free, open-source, GUI software, available for Windows or Mac. Does peak alignment, grouping, automated annotation (with reference to an external database or uploaded compounds list), isotope detection, and basic statistical analysis. 
 
 * **GC-Autofit** - Web app. Identifies and quantifies spectra from GC-MS. 
-
-* **KEGG Mapper** - Given a set of compounds of interest with their associated KEGG Ids, identifies them on a KEGG Map. https://www.genome.jp/kegg/mapper.html
 
 * [**MetFrag**](https://github.com/Don86/list-of-metabo-tools/wiki/metfrag) - Annotates peak data by looking up your online database of choice (e.g. KEGG, HMDB, etc). Available as a web app (GUI), command line tool, or R package. 
 
