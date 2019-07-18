@@ -17,6 +17,10 @@
     * **KEGG Mapper** - Given a set of compounds of interest with their associated KEGG Ids, identifies them on a KEGG Map. 
     * **iPath** - A friendlier version of KEGG Mapper, with an API. 
 
+### Special Mentions
+* Pathway enrichment analysis (via MetaboAnalyst.ca) - given an AUC table of the compounds of 2 experimental groups, returns a list of significantly impacted KEGG pathways. 
+* Vanted/Cytoscape - downloaded software to draw graphs in. Has access to KEGG. Note that KEGG maps were written more to be human- than machine-readable, though - this limits how reliable any data-overlaying operations may be (e.g. showing bar charts on nodes). For example, see [hsa001900](https://www.kegg.jp/kegg-bin/show_pathway?hsa00190). 
+
 ## Metabolomics Data-Preprocessing Tools
 
 A non-exhaustive list of open source metabolomics tools. If they're not here, they're either (a) deprecated (b) obscure enough that other major platforms don't use them, or (c) so difficult to find that they're probably not commonly used, which is in itself a good indicator of usefulness. 
