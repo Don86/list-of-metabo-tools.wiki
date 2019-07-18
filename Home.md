@@ -2,7 +2,7 @@
 
 | Name         | Manually-drawn? | Map Source                                                       | SVG  Exportable? | API | Species filter? | Friendly? | Free?                      |
 |--------------|-----------------|------------------------------------------------------------------|------------------|-----|-----------------|-----------|----------------------------|
-| Metacyc      | Yes             | Curated from publications,  with different tiers of reliability. | N                |     | Y               | 3         | Y for academic researchers |
+| Metacyc      | Yes             | Curated from publications,  with different tiers of reliability. | Y                |     | Y               | 3         | Y for academic researchers |
 | BioCyc       | Unknown         | Curated from publications, with different tiers of reliability.  | Unknown          | Y   | Y               | 1         | N                          |
 | SMPDB        | Yes             | Not declared                                                     | Y                | N   | N, HU only      | 8         | Y                          |
 | WikiPathways | Yes             | User-submitted                                                   | Y                | Y   | Y               | 10        | Y                          |
