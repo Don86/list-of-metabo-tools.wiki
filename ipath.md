@@ -11,7 +11,7 @@ C00026 W20 #ff0000
 R01900 W10 #33ff33
 ```
 
-[Here's] a link to a website that helps you pick hex colour codes. On clicking `Submit data`, the entire map will be coloured in grey, except the 3 components that are drawn: two nodes on the TCA cycle (C00417 and C00026, highlighted in red, that is #ff0000), and one connecting line (R01900, a.k.a. "edge", which is actually a reaction, highlighted in bright green).
+[Here's](https://htmlcolorcodes.com) a link to a website that helps you pick hex colour codes. On clicking `Submit data`, the entire map will be coloured in grey, except the 3 components that are drawn: two nodes on the TCA cycle (C00417 and C00026, highlighted in red, that is #ff0000), and one connecting line (R01900, a.k.a. "edge", which is actually a reaction, highlighted in bright green).
 
 ## Advanced Options
 Click on `Show advanced options` to reveal, well, more options:
